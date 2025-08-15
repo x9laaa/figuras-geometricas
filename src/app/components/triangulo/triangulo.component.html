@@ -1,0 +1,29 @@
+<ion-card>
+
+  <ion-card-header>
+    <ion-card-title>Triangulo</ion-card-title>
+    <ion-card-subtitle>Perimetro</ion-card-subtitle>
+  </ion-card-header>
+  <ion-card-content>
+    <ion-text>El perimetro de un triangulo es la suma de las longitudes de sus tres lados. En otras palabras, es la medida total del contorno o borde del triangulo </ion-text>
+  </ion-card-content>
+  <img alt="Círculo" src="assets/triangulo.png" style="max-width: 400px; margin: auto;"/>
+  <ion-item class="ion-margin-top">
+    <ion-label position="floating">Lado A</ion-label>
+    <ion-input type="number" [(ngModel)]="ladoA"></ion-input>
+  </ion-item>
+  <ion-item class="ion-margin-top">
+    <ion-label position="floating">Lado B</ion-label>
+    <ion-input type="number" [(ngModel)]="ladoB"></ion-input>
+  </ion-item>
+  <ion-item class="ion-margin-top">
+    <ion-label position="floating">Lado C</ion-label>
+    <ion-input type="number" [(ngModel)]="ladoC"></ion-input>
+  </ion-item>
+  <ion-button shape="round" class="ion-margin" (click)="calcular()">Calcular</ion-button>
+   <ion-text *ngIf="resultado !== null" class="ion-margin-top" style="display:block;">
+    <h2>Resultado: {{ resultado | number:'1.2-2' }}</h2>
+  </ion-text>
+
+
+</ion-card>

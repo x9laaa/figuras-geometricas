@@ -1,0 +1,15 @@
+<ion-content [fullscreen]="true">
+  <ion-item>
+    <ion-label>Figura Geométrica</ion-label>
+    <ion-select slot="end" placeholder="Escoja una figura geométrica" [(ngModel)]="figuraSeleccionada">
+      <ion-select-option value="circulo">Círculo</ion-select-option>
+      <ion-select-option value="triangulo">Triángulo</ion-select-option>
+    </ion-select>
+  </ion-item>
+
+  <div id="container">
+    <app-circulo *ngIf="figuraSeleccionada === 'circulo'"></app-circulo>
+    <app-triangulo *ngIf="figuraSeleccionada === 'triangulo'"></app-triangulo>
+  </div>
+
+</ion-content>
